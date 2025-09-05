@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto</title>
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #121821;
+      --text: #e8eef6;
+      --muted: #a9b4c4;
+      --accent: #4f8cff;
+      --accent-2: #22c55e;
+      --danger: #ef4444;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: radial-gradient(1200px 700px at 10% -10%, #1a2230 0%, #0b0f14 60%); color: var(--text); }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px);
+      background: rgba(11,15,20,.75); border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: .8rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    #contacto img.logo { display:block; width: 110px; height: auto; border-radius: 10px; }
+
+    /* Socials */
+    .social { list-style: none; display: flex; gap: .6rem; margin: 0; padding: 0; }
+    .social a { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 100px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); box-shadow: var(--shadow); transition: transform .15s ease, background .2s ease; }
+    .social a:hover { transform: translateY(-2px) scale(1.03); background: rgba(255,255,255,.12); }
+    .social img { width: 22px; height: 22px; }
+
+    /* Main */
+    main { max-width: 1100px; margin: 2rem auto; padding: 0 1rem 3rem; display: grid; grid-template-columns: 1.1fr .9fr; gap: 1.5rem; }
+    @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+
+    .card { background: linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.10); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .card h2 { margin: 0 0 .75rem; font-size: 1.3rem; }
+    .card .inner { padding: 1.2rem; }
+
+    /* Info list */
+    .info { display: grid; gap: .8rem; margin-top: .6rem; }
+    .info-item { display: grid; grid-template-columns: 36px 1fr; gap: .8rem; align-items: center; padding: .6rem .7rem; border-radius: 12px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+    .info-item .ico { display: inline-flex; align-items:center; justify-content:center; width: 36px; height: 36px; border-radius: 9px; background: rgba(255,255,255,.08); }
+    .info small { color: var(--muted); }
+
+    /* Form */
+    form { display: grid; gap: .9rem; }
+    label { font-size: .95rem; }
+    input, textarea, select { width: 100%; padding: .9rem 1rem; border-radius: 12px; border: 1px solid rgba(255,255,255,.14); background: rgba(6,10,14,.6); color: var(--text); outline: none; }
+    input:focus, textarea:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(79,140,255,.25); }
+    textarea { min-height: 140px; resize: vertical; }
+
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+    @media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+
+    .hint { font-size: .85rem; color: var(--muted); margin-top: -.3rem; }
+
+    .actions { display: flex; gap: .7rem; align-items: center; }
+    .btn { cursor: pointer; border: none; padding: .9rem 1.1rem; border-radius: 12px; font-weight: 600; }
+    .btn.primary { background: linear-gradient(180deg, var(--accent), #3b77ff); color: white; }
+    .btn.secondary { background: rgba(255,255,255,.08); color: var(--text); border: 1px solid rgba(255,255,255,.15); }
+
+    .alert { display: none; padding: .85rem 1rem; border-radius: 12px; background: rgba(34,197,94,.12); border: 1px solid rgba(34,197,94,.4); color: #bbf7d0; }
+    .alert.error { background: rgba(239,68,68,.12); border-color: rgba(239,68,68,.4); color: #fecaca; }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header id="cabecera">
+    <div class="wrap">
+      <div id="contacto">
+        <!-- Cambia la ruta al logo según tu proyecto -->
+        <img class="logo" src="img/Captura de pantalla 2025-08-11 111423.png" alt="Logo" width="110" height="73" />
+      </div>
+      <ul class="social" aria-label="Redes sociales">
+        <li>
+          <a href="https://www.facebook.com/share/172R8a8Rx4/" target="_blank" rel="noopener" aria-label="Facebook">
+            <img src="img/facebook.png" alt="Facebook" width="22" height="22" />
+          </a>
+        </li>
+        <li>
+          <a href="https://www.tiktok.com/@daanm_.0?_r=1&_d=eldkm8a5731mim&sec_uid=MS4wLjABAAAAqNrDs97ovl6aOESrx2yK1G8xrcdyqc0-M2Og5KwjNI7mgIYUtvdtt9f3XC1wsxGs&share_author_id=7344451893751628806&sharer_language=es&source=h5_m&u_code=ed34fjk2hjllk6&timestamp=1754960525&user_id=7344451893751628806&sec_user_id=MS4wLjABAAAAqNrDs97ovl6aOESrx2yK1G8xrcdyqc0-M2Og5KwjNI7mgIYUtvdtt9f3XC1wsxGs&item_author_type=1&utm_source=copy&utm_campaign=client_share&utm_medium=android&share_iid=7535984828358051589&share_link_id=d78dfb6f-c460-4df8-aaa6-c2855538fa13&share_app_id=1233&ugbiz_name=ACCOUNT&ug_btm=b8727%2Cb7360&social_share_type=5&enable_checksum=1" target="_blank" rel="noopener" aria-label="TikTok">
+            <img src="img/tik_tok.png" alt="TikTok" width="22" height="22" />
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/mng.daan_?igsh=MWxqZ3NrYm1ibTdscw==" target="_blank" rel="noopener" aria-label="Instagram">
+            <img src="img/Instagram.png" alt="Instagram" width="22" height="22" />
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- FORMULARIO -->
+    <section class="card">
+      <div class="inner">
+        <h2>Escríbenos</h2>
+        <p class="hint">Completa el formulario y te responderemos lo antes posible.</p>
+        <form id="contactForm" novalidate>
+          <div class="row">
+            <div>
+              <label for="nombre">Nombre completo</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required />
+            </div>
+            <div>
+              <label for="email">Correo electrónico</label>
+              <input id="email" name="email" type="email" placeholder="tunombre@correo.com" autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="row">
+            <div>
+              <label for="telefono">Teléfono (opcional)</label>
+              <input id="telefono" name="telefono" type="tel" placeholder="+502 5555 5555" autocomplete="tel" />
+            </div>
+            <div>
+              <label for="asunto">Asunto</label>
+              <input id="asunto" name="asunto" type="text" placeholder="Consulta, cotización, soporte…" required />
+            </div>
+          </div>
+
+          <div>
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte" required></textarea>
+          </div>
+
+          <div>
+            <label for="motivo">Motivo</label>
+            <select id="motivo" name="motivo">
+              <option value="Consulta general">Consulta general</option>
+              <option value="Soporte">Soporte</option>
+              <option value="Ventas">Ventas</option>
+              <option value="Otros">Otros</option>
+            </select>
+          </div>
+
+          <div>
+            <label style="display:flex; gap:.6rem; align-items:center;">
+              <input id="acepto" type="checkbox" required />
+              Acepto la política de privacidad y el uso de mis datos para contactarme.
+            </label>
+            <p class="hint">Tus datos no se compartirán con terceros.</p>
+          </div>
+
+          <div class="actions">
+            <button type="submit" class="btn primary">Enviar</button>
+            <button type="reset" class="btn secondary">Limpiar</button>
+          </div>
+
+          <p id="formAlert" class="alert" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- DATOS DE CONTACTO -->
+    <aside class="card">
+      <div class="inner">
+        <h2>Datos de contacto</h2>
+        <div class="info">
+          <div class="info-item">
+            <span class="ico">📧</span>
+            <div>
+              <div>correo@tuempresa.com</div>
+              <small>Escríbenos para soporte o ventas</small>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="ico">📞</span>
+            <div>
+              <div>+502 5555 5555</div>
+              <small>Lun–Vie, 9:00–18:00</small>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="ico">📍</span>
+            <div>
+              <div>Ciudad de Guatemala</div>
+              <small>Atención con cita previa</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    // === Configura aquí cómo deseas enviar el formulario ===
+    // Opción A (recomendada sin backend): Formspree
+    // 1) Crea un formulario en https://formspree.io/ y pega tu endpoint en FORM_ENDPOINT.
+    // 2) Deja USE_FORMSPREE = true
+    // Opción B: mailto (abre el cliente de correo del usuario)
+    // 1) Deja USE_FORMSPREE = false y configura MAIL_TO.
+
+    const USE_FORMSPREE = false; // cámbialo a true cuando tengas tu endpoint
+    const FORM_ENDPOINT = "";    // ej: "https://formspree.io/f/abcdxyz"
+    const MAIL_TO = "correo@tuempresa.com";
+
+    const form = document.getElementById('contactForm');
+    const alertBox = document.getElementById('formAlert');
+
+    function showAlert(msg, type = 'ok') {
+      alertBox.textContent = msg;
+      alertBox.className = 'alert' + (type === 'error' ? ' error' : '');
+      alertBox.style.display = 'block';
+    }
+
+    function validate() {
+      const required = ['nombre', 'email', 'asunto', 'mensaje'];
+      for (const id of required) {
+        const el = document.getElementById(id);
+        if (!el.value.trim()) {
+          el.focus();
+          showAlert('Por favor completa: ' + id, 'error');
+          return false;
+        }
+      }
+      const email = document.getElementById('email').value.trim();
+      const okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!okEmail) {
+        document.getElementById('email').focus();
+        showAlert('Ingresa un correo válido.', 'error');
+        return false;
+      }
+      const acepta = document.getElementById('acepto').checked;
+      if (!acepta) {
+        document.getElementById('acepto').focus();
+        showAlert('Debes aceptar la política de privacidad.', 'error');
+        return false;
+      }
+      return true;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      alertBox.style.display = 'none';
+      if (!validate()) return;
+
+      const data = {
+        nombre: document.getElementById('nombre').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        telefono: document.getElementById('telefono').value.trim(),
+        asunto: document.getElementById('asunto').value.trim(),
+        mensaje: document.getElementById('mensaje').value.trim(),
+        motivo: document.getElementById('motivo').value
+      };
+
+      if (USE_FORMSPREE && FORM_ENDPOINT) {
+        try {
+          const res = await fetch(FORM_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+          });
+          if (res.ok) {
+            showAlert('¡Gracias! Tu mensaje fue enviado.');
+            form.reset();
+          } else {
+            showAlert('No se pudo enviar. Intenta más tarde.', 'error');
+          }
+        } catch (err) {
+          showAlert('Error de red. Revisa tu conexión.', 'error');
+        }
+      } else {
+        // mailto de respaldo
+        const subject = encodeURIComponent('Contacto: ' + data.asunto);
+        const body = encodeURIComponent(
+          `Nombre: ${data.nombre}\nCorreo: ${data.email}\nTeléfono: ${data.telefono}\nMotivo: ${data.motivo}\n\nMensaje:\n${data.mensaje}`
+        );
+        window.location.href = `mailto:${MAIL_TO}?subject=${subject}&body=${body}`;
+        showAlert('Abriendo tu cliente de correo…');
+      }
+    });
+  </script>
+</body>
+</html>

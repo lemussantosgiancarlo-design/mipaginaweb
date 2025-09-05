@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/*Encabezado*/
+section#superior{
+    background: #948E99;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #2E1437, #948E99);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #2E1437, #948E99); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    height: 790px;
+}
+header#cabecera{
+    display: block;
+    margin: auto;
+    width: 940px;
+    height: 98px;
+}
+#cabecera ul{
+    float: right;
+    list-style: none;
+    display: block;
+    margin: 0;
+    margin-top: 15px;
+    padding: 0;
+    height: 65px;
+    width: 175;
+}
+#cabecera ul li{
+    display: block;
+    float: right;
+    margin-right: 10PX;
+    margin-top: 10px;
+    height: 45px;
+    width: 45px;
+}
+div#logo{
+    float: left;
+    height: 50px;
+    margin-top: 25px;
+    width: 188px;
+}
+nav{
+    background: #0d82ff;
+    display: block;
+    height: 45px;
+    margin: auto;
+    padding: 0;
+    width: 940px;
+}
+nav ul{
+    display: block;
+    float: left;
+    list-style: none;
+}
+nav li{
+    float: left;
+}
+nav a {
+    color: #fff;
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 19px;
+    height: 25px;
+    padding: 10px;
+    text-decoration: none;
+}
+nav a:hover, a:focus{
+    background: #6f68d0;
+    color: #000;
+}   
+#slider{
+    display: block;
+    margin: auto;
+    margin-top: 10px;
+    height: 295px;
+    width: 940px;
+}
+section#contenedor{
+    background: #1F1C2C;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #928DAB, #1F1C2C);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #928DAB, #1F1C2C); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+section#contenedorinterior{
+    background: cacad9;
+    display: block;
+    margin: auto;
+    width: 940px;
+}
+section#contenido{
+    display: block;
+    float: left;
+    margin-top: 10px;
+    width: 700px;
+}
+aside{
+  background: #2980B9;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #FFFFFF, #6DD5FA, #2980B9);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #FFFFFF, #6DD5FA, #2980B9); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    display: block;
+    float: right;
+    margin: auto;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    width: 230px;
+}
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    color: #302d30;
+    padding: 10px;
+}
+h3{
+    background: #017f9e8e;
+    color: #ffffff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    padding: 10px;
+}
+h4{
+    background: #000000;
+    color: #ffffff;
+    vertical-align: middle;
+    padding-top: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    height: 35px;
+    text-align: center;
+}
+h5{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    margin-top: 10px;
+}
+p{
+    color: #31313f;
+    font-family: 13xp;
+    text-align: justify;
+}
+.info p{
+    color: #302d30;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    padding: 10px;
+}
+#limpiar{
+    clear:both;
+}
+/*Pie de página*/
+section#inferior{
+    background: #3b3b3b;
+}
+footer{
+    display: block;
+    margin: auto;
+    height: 130px;
+    width: 940px;
+}
+#infocontacto{
+    color: #fff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    display: block;
+    float: left;
+    margin-top: 35px;
+    text-align: left;
+    width: 300px;
+}
+#powered{
+    color: #fff;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    display: block;
+    float: left;
+    margin-top: 35px;
+    text-align: right;
+    width: 300px;
+}
+.info{
+    background: #a6a6c0;
+    border: 1px solid #a8a8b7;
+    margin: auto;
+    margin-bottom: 10px;
+    display: block;
+    float: left;
+    padding: 0;
+    width: 700px;
+}
+.info img{
+    display: block;
+    float: left;
+    margin: 10px;
+}
+.info p{
+    display: block;
+    width: 460px;
+    float: right;
+}
+.comoempresa{
+    width: 700px;
+    display: block;
+    float: left;
+}
+h6{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    color: #32323f;
+}
+h1{
+    color: #858593;
+    display: block;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+#proyectos{
+    display: block;
+    margin: auto;
+    float: left;
+    width: 320px;
+}
+#proyectos p{
+    width: 300px;
+}
+#imgproyectos img{
+    display: block;
+    float: right;
+    margin-top: 10px;
+    margin-right: 10px;
+    width: 358px;
+}
+.proyectosm{
+    display: inline-block;
+    width: 230px;
+}
+.proyectosm p{
+    width: 210px;
+}
+.proyectosm h6{
+    margin-left: 10px;
+}
